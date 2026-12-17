@@ -309,7 +309,7 @@ const Index = () => {
               <p className="mt-3 text-xs text-primary-foreground/30">
                 Developed by{" "}
                 <a
-                  href="https://tinsites.site"
+                  href="https://tinsites.website"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline transition-colors hover:text-secondary"
